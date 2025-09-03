@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JavaScript Quiz App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center min-h-screen">
+
+  <div class="bg-white shadow-2xl rounded-2xl p-8 w-full max-w-xl text-center">
+    <h1 class="text-3xl font-extrabold text-indigo-600 mb-6">🚀 JavaScript Quiz</h1>
+
+    <!-- Quiz Box -->
+    <div id="quiz-box">
+      <!-- Progress -->
+      <div class="flex justify-between items-center mb-4">
+        <p id="progress" class="text-gray-600 font-medium">Question 1 of 10</p>
+        <p id="timer" class="text-red-500 font-bold text-lg">20s</p>
+      </div>
+
+      <!-- Question -->
+      <h2 id="question" class="text-xl font-semibold mb-6"></h2>
+
+      <!-- Answers -->
+      <div id="answers" class="grid grid-cols-1 gap-3"></div>
+
+      <!-- Next Button -->
+      <button id="next-btn" class="hidden w-full mt-6 bg-indigo-500 text-white py-2 rounded-xl hover:bg-indigo-600 transition">
+        Next Question
+      </button>
+    </div>
+
+    <!-- Result Box -->
+    <div id="result-box" class="hidden">
+      <h2 class="text-2xl font-bold text-green-600 mb-4">🎉 Quiz Completed!</h2>
+      <p id="score" class="text-lg font-medium mb-4"></p>
+      <button onclick="startQuiz()" class="bg-green-500 text-white py-2 px-6 rounded-xl hover:bg-green-600 transition">
+        Restart Quiz
+      </button>
+    </div>
+  </div>
+
+  <!-- Link JS -->
+  <script src="script.js"></script>
+</body>
+</html>
